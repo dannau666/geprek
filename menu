@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu - Josjis</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+body{background:#f6f8fb}
+a{text-decoration:none;color:inherit}
+header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;box-shadow:0 2px 20px rgba(0,0,0,.06);position:fixed;top:0;left:0;right:0;z-index:10}
+.logo{font-weight:800;font-size:22px;color:#0f3cc9}.logo span{color:#e11d2e}
+nav{display:flex;gap:14px;font-weight:700;font-size:14px}
+nav a.active{color:#0f3cc9}
+.btn-wa{background:#25D366;color:#fff;padding:10px 14px;border-radius:999px;font-weight:700;font-size:13px}
+.wrap{margin-top:80px;padding:20px;max-width:1000px;margin-left:auto;margin-right:auto}
+.wrap h1{font-size:30px}.wrap p{color:#666;margin:8px 0 20px}
+.grid{display:grid;gap:16px}
+@media(min-width:768px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,.07)}
+.card img{width:100%;height:180px;object-fit:cover}
+.b{padding:16px}.b p{font-size:13px;color:#666;margin:6px 0 10px}
+.price{display:flex;justify-content:space-between;align-items:center}.price b{color:#e11d2e}
+.price a{background:#111;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="logo">JOSJIS<span>.</span></div><nav><a href="index.html">Home</a><a href="menu.html" class="active">Menu</a><a href="cerita.html">Cerita</a></nav><a class="btn-wa" href="https://wa.me/6281234567890">Pesan WA</a></header>
+<div class="wrap">
+<h1>Semua Menu Josjis 🍗</h1><p>Pilih favoritmu, langsung pesan via WA.</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=800&q=80"><div class="b"><h3>Geprek Original</h3><p>Sambal bawang original, gurih nagih.</p><div class="price"><b>Rp 18.000</b><a href="https://wa.me/6281234567890?text=Mau%20Original">Pesan</a></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800&q=80"><div class="b"><h3>Geprek Sambal Ijo</h3><p>Pedas segar, nampol.</p><div class="price"><b>Rp 20.000</b><a href="https://wa.me/6281234567890?text=Mau%20Ijo">Pesan</a></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=800&q=80"><div class="b"><h3>Geprek Keju Lumer</h3><p>Keju mozarella lumer.</p><div class="price"><b>Rp 25.000</b><a href="https://wa.me/6281234567890?text=Mau%20Keju">Pesan</a></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=800&q=80"><div class="b"><h3>Geprek Matah</h3><p>Sambal matah Bali, wangi sereh.</p><div class="price"><b>Rp 22.000</b><a href="https://wa.me/6281234567890?text=Mau%20Matah">Pesan</a></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=800&q=80"><div class="b"><h3>Paket Hemat Ber-2</h3><p>2 ayam + 2 nasi + 2 es teh.</p><div class="price"><b>Rp 35.000</b><a href="https://wa.me/6281234567890?text=Mau%20Paket">Pesan</a></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800&q=80"><div class="b"><h3>Geprek Level 10</h3><p>Buat yang berani doang.</p><div class="price"><b>Rp 23.000</b><a href="https://wa.me/6281234567890?text=Mau%20Level10">Pesan</a></div></div></div>
+</div>
+</div>
+</body>
+</html>
