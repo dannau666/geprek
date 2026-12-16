@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cerita Kami - Josjis</title>
+<title>Menu - Josjis</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Plus Jakarta Sans',sans-serif}
-body{background:#fff;color:#111;overflow-x:hidden}
+body{background:#f6f8fb;color:#111;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);display:flex;justify-content:space-between;align-items:center;padding:12px 16px;box-shadow:0 4px 20px rgba(0,0,0,.06)}
 .logo{font-weight:800;font-size:22px;color:#0f3cc9;letter-spacing:-1px}.logo span{color:#e11d2e}
@@ -15,70 +15,58 @@ nav{display:flex;gap:8px}
 nav a{font-weight:700;font-size:13px;padding:8px 12px;border-radius:999px;background:#f1f4ff;color:#0f3cc9}
 nav a.active{background:#0f3cc9;color:#fff}
 .btn-wa{background:#25D366;color:#fff;padding:9px 14px;border-radius:999px;font-weight:800;font-size:12px;box-shadow:0 6px 15px rgba(37,211,102,.35)}
-.hero{margin-top:64px;background:linear-gradient(135deg,#0f3cc9,#1a56ff);color:#fff;padding:36px 20px 40px;text-align:center;position:relative;overflow:hidden}
+.hero{margin-top:64px;background:linear-gradient(135deg,#0f3cc9,#1a56ff);color:#fff;padding:30px 20px 36px;text-align:center;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;width:260px;height:260px;background:rgba(255,255,255,.15);border-radius:50%;top:-100px;right:-80px;animation:float 5s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
-.hero span{display:inline-block;background:#ffe600;color:#111;padding:7px 14px;border-radius:999px;font-weight:800;font-size:12px;position:relative;z-index:2}
-.hero h1{font-size:32px;line-height:1.1;margin:14px 0 8px;position:relative;z-index:2}.hero h1 em{color:#ffe600;font-style:normal}
-.hero p{opacity:.9;font-size:14px;position:relative;z-index:2}
-.wrap{max-width:800px;margin:auto;padding:24px 20px}
-.wrap img{width:100%;border-radius:22px;margin:14px 0;box-shadow:0 15px 35px rgba(0,0,0,.15)}
-.year{display:inline-block;background:#0f3cc9;color:#fff;padding:6px 12px;border-radius:999px;font-weight:800;font-size:12px;margin-top:18px}
-.wrap h2{font-size:22px;margin:8px 0}.wrap p{color:#444;line-height:1.8;font-size:15px;margin-bottom:12px}
-.quote{background:#f6f8fb;border-left:5px solid #e11d2e;padding:18px;border-radius:14px;font-weight:700;line-height:1.6;margin:18px 0}
-.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:18px 0;text-align:center}
-.grid3 div{background:#f6f8fb;padding:16px 8px;border-radius:16px}.grid3 b{font-size:20px;display:block;color:#0f3cc9}.grid3 span{font-size:12px;color:#666}
-.steps div{display:flex;gap:12px;margin:14px 0;align-items:flex-start}
-.num{width:36px;height:36px;min-width:36px;background:#e11d2e;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800}
-.steps b{font-size:15px}.steps p{font-size:13px}
-.banner{background:#111;color:#fff;border-radius:24px;padding:24px;text-align:center;margin:20px 0}
-.banner h2{font-size:22px}.banner p{opacity:.8;font-size:13px;margin:8px 0 14px;color:#ddd}
-.banner a{display:inline-block;background:#e11d2e;color:#fff;padding:13px 24px;border-radius:999px;font-weight:800}
-footer{background:#f6f8fb;padding:20px;text-align:center;font-size:13px;color:#666}
+.hero h1{font-size:32px;line-height:1.1;position:relative;z-index:2}.hero h1 span{color:#ffe600}
+.hero p{opacity:.9;font-size:14px;margin-top:8px;position:relative;z-index:2}
+.filter{display:flex;gap:8px;justify-content:center;margin-top:16px;position:relative;z-index:2;flex-wrap:wrap}
+.filter span{background:rgba(255,255,255,.2);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.filter span.on{background:#fff;color:#0f3cc9}
+.wrap{padding:20px;max-width:1000px;margin:auto}
+.grid{display:grid;gap:14px}
+@media(min-width:768px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.07);animation:up .5s ease;position:relative}
+@keyframes up{from{transform:translateY(15px);opacity:0}to{transform:translateY(0);opacity:1}}
+.card img{width:100%;height:180px;object-fit:cover}
+.badge-hot{position:absolute;top:12px;left:12px;background:#e11d2e;color:#fff;padding:6px 10px;border-radius:999px;font-size:11px;font-weight:800}
+.b{padding:14px}.b h3{font-size:16px}.b p{font-size:13px;color:#666;margin:5px 0 10px;line-height:1.5}
+.stars{font-size:12px;color:#f59e0b;margin-bottom:8px}
+.price{display:flex;justify-content:space-between;align-items:center}.price b{color:#e11d2e;font-size:16px}.price s{font-size:12px;color:#999}
+.price a{background:#111;color:#fff;padding:9px 15px;border-radius:999px;font-size:12px;font-weight:700}
+.banner{margin:10px 20px 24px;background:#111;color:#fff;border-radius:24px;padding:22px;text-align:center}
+.banner h2{font-size:22px}.banner p{opacity:.8;font-size:13px;margin:8px 0 14px}
+.banner a{display:inline-block;background:#25D366;color:#fff;padding:12px 22px;border-radius:999px;font-weight:800}
+footer{background:#fff;padding:20px;text-align:center;font-size:13px;color:#666}
 .wa-float{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:999px;font-weight:800;font-size:14px;z-index:200;box-shadow:0 10px 25px rgba(37,211,102,.5);animation:float 3s ease-in-out infinite}
 </style>
 </head>
 <body>
 <header>
 <div class="logo">JOSJIS<span>.</span></div>
-<nav><a href="index.html">Home</a><a href="menu.html">Menu 🍗</a><a href="cerita.html" class="active">Cerita ✨</a></nav>
+<nav><a href="index.html">Home</a><a href="menu.html" class="active">Menu 🍗</a><a href="cerita.html">Cerita ✨</a></nav>
 <a class="btn-wa" href="https://wa.me/6281234567890">Pesan WA</a>
 </header>
-
 <div class="hero">
-<span>✨ OUR STORY SINCE 2019</span>
-<h1>Dari Warung Kecil,<br>Untuk <em>Jakarta.</em></h1>
-<p>Cerita dibalik pedasnya Josjis yang bikin 12.500+ orang ketagihan.</p>
+<h1>Semua Menu<br><span>JOSJIS 🍗</span></h1>
+<p>Pilih favoritmu, langsung pesan via WA. Dijamin fresh!</p>
+<div class="filter"><span class="on">🔥 Semua</span><span>🍗 Ayam</span><span>📦 Paket</span><span>🌶️ Pedas</span></div>
 </div>
-
 <div class="wrap">
-<img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=900&q=80">
-<div class="grid3"><div><b>12.500+</b><span>Pelanggan</span></div><div><b>4.9 / 5.0</b><span>Rating</span></div><div><b>7 Tahun</b><span>Berdiri</span></div></div>
-
-<span class="year">2019 - AWAL MULA</span>
-<h2>Awalnya Cuma Iseng</h2>
-<p>Josjis berawal dari dapur kecil di rumah. Kita cuma jualan buat tetangga. Tapi karena sambalnya beda, tetangga ngajak temennya, temennya ngajak temennya lagi. Sampai akhirnya antriannya panjang.</p>
-<div class="quote">"Kita gak pernah niat jadi besar. Kita cuma mau bikin ayam geprek yang kita sendiri bangga makan."<br><span style="font-weight:400;color:#666;font-size:13px">- Founder Josjis</span></div>
-
-<span class="year">KENAPA BEDA?</span>
-<h2>Kenapa Sambal Kita Beda?</h2>
-<div class="steps">
-<div><div class="num">1</div><div><b>Ayam Digoreng Dadakan</b><p>Gak pernah stok lama. Pesan baru goreng, jadi masih krispi.</p></div></div>
-<div><div class="num">2</div><div><b>Sambal Diulek Tiap Pagi</b><p>Bukan sambal botolan. Diulek fresh setiap pagi.</p></div></div>
-<div><div class="num">3</div><div><b>Cabai Dari Petani Langsung</b><p>Cabai dipilih langsung dari petani, jadi pedasnya fresh.</p></div></div>
+<div class="grid">
+<div class="card"><span class="badge-hot">BEST SELLER</span><img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=800&q=80"><div class="b"><h3>Geprek Original</h3><p>Sambal bawang original, gurih nagih. Paling banyak dipesan!</p><div class="stars">⭐⭐⭐⭐⭐ 4.9 (2.1k)</div><div class="price"><div><b>Rp 18.000</b> <s>Rp 22.000</s></div><a href="https://wa.me/6281234567890?text=Mau%20Original">Pesan →</a></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800&q=80"><div class="b"><h3>Geprek Sambal Ijo</h3><p>Pedas segar, nampol. Buat pecinta pedas segar.</p><div class="stars">⭐⭐⭐⭐⭐ 4.8 (1.4k)</div><div class="price"><div><b>Rp 20.000</b></div><a href="https://wa.me/6281234567890?text=Mau%20Ijo">Pesan →</a></div></div></div>
+<div class="card"><span class="badge-hot">FAVORIT ANAK</span><img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=800&q=80"><div class="b"><h3>Geprek Keju Lumer</h3><p>Keju mozarella lumer, creamy banget.</p><div class="stars">⭐⭐⭐⭐⭐ 5.0 (980)</div><div class="price"><div><b>Rp 25.000</b></div><a href="https://wa.me/6281234567890?text=Mau%20Keju">Pesan →</a></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=800&q=80"><div class="b"><h3>Geprek Matah</h3><p>Sambal matah Bali, wangi sereh, segar.</p><div class="stars">⭐⭐⭐⭐ 4.7 (750)</div><div class="price"><div><b>Rp 22.000</b></div><a href="https://wa.me/6281234567890?text=Mau%20Matah">Pesan →</a></div></div></div>
+<div class="card"><span class="badge-hot">HEMAT</span><img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=800&q=80"><div class="b"><h3>Paket Hemat Ber-2</h3><p>2 ayam + 2 nasi + 2 es teh. Paling hemat!</p><div class="stars">⭐⭐⭐⭐⭐ 4.9 (1.8k)</div><div class="price"><div><b>Rp 35.000</b> <s>Rp 45.000</s></div><a href="https://wa.me/6281234567890?text=Mau%20Paket">Pesan →</a></div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800&q=80"><div class="b"><h3>Geprek Level 10</h3><p>Buat yang berani doang. Cabai 10x lipat!</p><div class="stars">⭐⭐⭐⭐ 4.8 (620)</div><div class="price"><div><b>Rp 23.000</b></div><a href="https://wa.me/6281234567890?text=Mau%20Level10">Pesan →</a></div></div></div>
 </div>
-
-<span class="year">2026 - SEKARANG</span>
-<h2>Misi Kita Tetep Sama</h2>
-<p>Sekarang Josjis udah dipercaya 12.500+ pelanggan. Misi kita tetep sama: Ayam enak, halal, harga jujur. Dan bikin semua orang di Jakarta ketagihan pedasnya Josjis.</p>
-
+</div>
 <div class="banner">
-<h2>Udah Laper Baca Ceritanya?</h2>
-<p>Langsung aja pesen, jangan cuma dibayangin doang.</p>
-<a href="menu.html">🍗 Lihat Menu & Pesan →</a>
+<h2>Bingung Mau Pilih Yang Mana?</h2>
+<p>Chat aja, kita rekomendasiin yang paling cocok buat lidah lu.</p>
+<a href="https://wa.me/6281234567890">💬 Tanya Admin</a>
 </div>
-</div>
-
 <footer>© 2026 Josjis • <a href="index.html" style="color:#0f3cc9;font-weight:800">← Balik ke Home</a></footer>
 <a class="wa-float" href="https://wa.me/6281234567890">💬 Pesan Sekarang</a>
 </body>
